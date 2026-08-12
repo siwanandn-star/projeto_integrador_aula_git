@@ -97,6 +97,11 @@ flex-direction: column;
     border-radius: 5px;
     display: flex;
     justify-content: center;
+    transition: background 1s;
+
+}.anuncios:hover, .anuncios:focus{
+    background-color: pink;
+    border: 1px double lime;
 }
 
 .imagem{

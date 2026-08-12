@@ -1,0 +1,39 @@
+@import url("styles/header.css");
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Spray+Paint&display=swap');
+
+
+
+:root{
+    --font-segoe: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    --color-light-blue:rgb(183, 183, 197);
+--font-rubik:"Rubik Spray Paint", system-ui;
+  --color-black:rgb(12, 12, 12);
+
+}
+
+body{background-color: var(--color-light-blue);
+    font-family: var(--font-segoe);
+
+}
+
+.corpo
+{padding: 1rem;}
+
+.cabecalho{
+    background-color: rgb(84, 84, 156);
+    border-radius: 10px;
+    text-align: center;
+    color: aliceblue;
+    padding: 5rem;
+}
+.sessao{
+    display: flex;
+    flex-wrap: wrap;
+    width: calc(100% -2rem);
+    padding: 1rem;
+    margin: 1rem 0 1rem;
+    border-radius: 5px;
+    gap: 1rem
+
+}
+
