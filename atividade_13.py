@@ -1,8 +1,8 @@
-nome=input("nome do funcionário")
-salario=float(input("salario funcionario"))
-horas extras=float(input("valor das horas extras"))
-valor do desconto=float(input("valor do desconto"))
+nome=input("nome do funcionário:")
+salario=float(input("salario funcionario:"))
+horas_extras=float(input("valor das horas extras:"))
+valor_desconto=float(input("valor desconto:"))
 
-total=(salario+horas extras)-valor do desconto
-print("o funcionario tem a receber $ , total")
+total=(salario+ horas_extras)-valor_desconto
+print("o funcionario tem a receber: $ total" , total)
 
